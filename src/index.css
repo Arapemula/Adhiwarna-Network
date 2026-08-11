@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+@theme {
+  --color-zentra-bg: #f3f4f8;
+  --color-zentra-sidebar: #ffffff;
+  --color-zentra-card: #ffffff;
+  --color-zentra-primary: #635bff;
+  --color-zentra-primaryHover: #5046e5;
+  --color-zentra-accent: #635bff;
+  --color-zentra-textMain: #0f172a;
+  --color-zentra-textMuted: #64748b;
+  --color-zentra-pillBg: #f1f0fe;
+  --color-zentra-pillText: #635bff;
+  --color-zentra-greenPillBg: #dcfce7;
+  --color-zentra-greenPillText: #15803d;
+  --color-zentra-orangePillBg: #fef3c7;
+  --color-zentra-orangePillText: #b45309;
+  --color-zentra-redPillBg: #fee2e2;
+  --color-zentra-redPillText: #b91c1c;
+
+  --font-sans: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  
+  --shadow-zentra: 0 4px 20px -2px rgba(15, 23, 42, 0.05);
+  --shadow-zentra-hover: 0 12px 28px -4px rgba(15, 23, 42, 0.08);
+}
+
+body {
+  background-color: #f3f4f8;
+  color: #0f172a;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Custom Scrollbars */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Clean Professional Shadows & Cards */
+.zentra-glass {
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.zentra-card-shadow {
+  box-shadow: 0 4px 16px -2px rgba(15, 23, 42, 0.04), 0 2px 6px -1px rgba(0, 0, 0, 0.02);
+}
